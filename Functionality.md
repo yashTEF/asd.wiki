@@ -8,3 +8,5 @@
    smooth transaction of data manipulation and definition
 
 For the complete documentation regarding Online-Training-Website - [Click Here](https://github.com/yashTEF/asd/blob/main/OnlineVideoTraining.pdf)
+
+Here's a map of the System Requirements for the project - [Click Here](https://github.com/yashTEF/asd/blob/main/combinedpdf.pdf)

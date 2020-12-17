@@ -4,4 +4,4 @@ Online-Training-Website follows a release cycles with a sprint planned every 3 w
 The epics and features that roll into a milestone are determined by pull request readiness of the feature at the time a milestone begins. In other words, we only place into a milestone features that are code complete and waiting for master-integration and testing.
 
 
-For User Stories and Epics - [Click Here](https://github.com/yashTEF/asd/blob/main/asdProject.pdf)
+For User Stories and Epics - [Click Here](https://github.com/yashTEF/asd/blob/main/asd Project.pdf)
